@@ -41,13 +41,6 @@
 * Integration with payment systems
 * Enhanced data security
 
-## Author
-
-* B. Poorna Adhest
-• Add mobile app support
-Improve security features
-• Include Al-based course recommendations
-
 ##Author
 
 • B. Poorna Adhest
